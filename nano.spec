@@ -1,12 +1,12 @@
 Summary:	GNU nano - Nano's ANOther editor, an enhanced free Pico clone
 Summary(pl.UTF-8):	GNU nano - jeszcze jeden edytor: darmowy, rozbudowany klon Pico
 Name:		nano
-Version:	9.3
+Version:	9.4
 Release:	1
 License:	GPL v3+
 Group:		Applications/Editors
 Source0:	https://www.nano-editor.org/dist/v9/%{name}-%{version}.tar.xz
-# Source0-md5:	855760d4e27b81a5f5d0fc28717ee8f1
+# Source0-md5:	c9f8c718c637a3219cbf5d3f5f47906d
 Source1:	%{name}.desktop
 Source2:	%{name}.png
 Patch0:		%{name}-info.patch
