@@ -1,8 +1,8 @@
---- nano-9.3/doc/nano.texi.orig	2026-10-21 08:28:11.000000000 +0200
-+++ nano-9.3/doc/nano.texi	2026-11-06 19:54:14.180152629 +0100
+--- nano-9.4/doc/nano.texi.orig	2026-12-17 08:16:43.000000000 +0100
++++ nano-9.4/doc/nano.texi	2026-12-18 20:19:47.569029678 +0100
 @@ -16,9 +16,9 @@ The complete manual for the GNU nano tex
- @set VERSION 9.3
- @set UPDATED October 2026
+ @set VERSION 9.4
+ @set UPDATED December 2026
  
 -@dircategory Editors
 +@dircategory Editors:
